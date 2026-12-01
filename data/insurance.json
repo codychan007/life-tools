@@ -239,6 +239,24 @@
     "title_en": "Government healthcare policy: what's new?",
     "items": [
       {
+        "date": "2026-11-25",
+        "title": "社區藥物名冊 12 月 30 日推出",
+        "title_en": "Community Drug Formulary to launch on December 30",
+        "points": [
+          "名冊共 151 項藥物，即現有慢病共治計劃基本藥物名單 113 項，加 38 項新增藥物；範圍由 8 類慢性疾病及 11 類急性病況，擴展至包括泌尿科、眼科及皮膚科",
+          "基層醫療共同治理網絡治療階段參加者：第一層（146 項非專利藥）每項每星期 $2，第二層（5 項專利藥）每項每星期 $30；每名參加者每年有 $200 政府資助，用於抵銷第一層藥費，不可結轉",
+          "新增藥物嘅病人藥費約為市價十分之一至三分之一；首批約 7 萬名已完成「三高」或慢性乙型肝炎篩查嘅病人受惠"
+        ],
+        "points_en": [
+          "The formulary covers 151 drugs: the 113 drugs on the existing Chronic Disease Co-Care Scheme basic list plus 38 new drugs; coverage widens from 8 chronic diseases and 11 acute conditions to also include urology, ophthalmology and dermatology",
+          "For treatment-phase participants in the Primary Healthcare Co-care Network: Tier 1 (146 non-patent drugs) costs $2 per drug per week and Tier 2 (5 patent drugs) costs $30 per drug per week; each participant gets a government subsidy of $200 a year to offset Tier 1 charges, which cannot be carried over",
+          "Patients pay about one-tenth to one-third of the market price for the newly added drugs; about 70,000 patients who have completed 'three highs' or chronic hepatitis B screening benefit first"
+        ],
+        "source": "醫務衞生局新聞公報（2026 年 11 月 25 日）",
+        "source_en": "Health Bureau press release (November 25, 2026)",
+        "sourceUrl": "https://www.info.gov.hk/gia/general/202611/25/P2026112500193.htm"
+      },
+      {
         "date": "2026-10-23",
         "title": "社區藥房計劃病人配對啟動；基層醫療共同護理網絡診症共付費調整",
         "title_en": "Community Pharmacy Programme patient pairing starts; Primary Healthcare Co-care Network co-payment adjustments",
@@ -291,8 +309,8 @@
         "sourceUrl": "https://www.info.gov.hk/gia/general/202609/16/P2026091600271.htm"
       }
     ],
-    "asOf": "2026-11-01",
-    "reviewBy": "2026-12-11",
+    "asOf": "2026-12-01",
+    "reviewBy": "2027-01-10",
     "archive": [
       {
         "date": "2026-01-01",
